@@ -4,7 +4,11 @@ Design
    * blogs
       * title, URLs, categories
    * => Cf issue #1
-* how to cache downloaded feeds? Memory? Filesystem? How to leverage http cache settings
+* how to cache downloaded feeds? Memory? Filesystem? 
+* How to leverage http cache settings
+  * only fetch header, compare against some measure, download feed
+  * if HTTP header has  `cache-control => max-age` or `last-modified`, use that
+  * if not (BR :-( ), then what?
 * generate category pages
   * filter json by category
   * apply pagewriter.js
