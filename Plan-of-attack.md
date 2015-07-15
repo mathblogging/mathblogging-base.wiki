@@ -5,10 +5,12 @@ Design
       * title, URLs, categories
    * => Cf issue #1
 * how to cache downloaded feeds? Memory? Filesystem? 
+  * Decision: local xml files, separate fetcher for now (maybe just use wget?) 
 * How to leverage http cache settings
   * only fetch header, compare against some measure, download feed
   * if HTTP header has  `cache-control => max-age` or `last-modified`, use that
   * if not (BR :-( ), then what?
+  * won't work.
 * generate category pages
   * filter json by category
   * apply pagewriter.js
@@ -29,3 +31,4 @@ Design
      * http://stackoverflow.com/questions/5922842/getting-http-headers-with-node-js
      * https://github.com/request/request
 * revisit promises
+* truncate actual article content: https://github.com/huang47/nodejs-html-truncate
