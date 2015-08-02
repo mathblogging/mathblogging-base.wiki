@@ -35,3 +35,8 @@ Design
 * revisit es6
 * truncate actual article content: https://github.com/huang47/nodejs-html-truncate
 * testing: https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4
+
+
+---
+
+* We haven't tackled the "all posts" yet, both feed and page.  Perhaps we should redesign things to build a global feed first and use that to build all pages and feeds? I.e., combine all feeds, tag each item with its categories etc.
