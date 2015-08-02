@@ -10,7 +10,7 @@ Design
   * only fetch header, compare against some measure, download feed
   * if HTTP header has  `cache-control => max-age` or `last-modified`, use that
   * if not (BR :-( ), then what?
-  * won't work.
+  * won't work. Ignore for now.
 * generate category pages
   * filter json by category
   * apply pagewriter.js
@@ -19,10 +19,12 @@ Design
   * apply pagewriter.js
   * performance hit: we're doing it twice
 * front page: category page for twitter feed of editor picks
-* next iteration:
+  * use editor.js to search twitter and create feed and frontpage simultaneously
+* maybe iterate towards:
   * create feed object for each category and all-posts page
   * go through feeds and stream posts into "open" feedobjects
   * at the end of all feedprocesing, finish the feedobjects pass them to pagewriter.js
+  * and pass the global feed to pagewriter
 * import data from mathblogging into json
 * we need dates in the json
   * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse
@@ -30,5 +32,6 @@ Design
   * how to read http headers
      * http://stackoverflow.com/questions/5922842/getting-http-headers-with-node-js
      * https://github.com/request/request
-* revisit promises
+* revisit es6
 * truncate actual article content: https://github.com/huang47/nodejs-html-truncate
+* testing: https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4
