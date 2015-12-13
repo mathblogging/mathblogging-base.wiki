@@ -1,3 +1,12 @@
+### What's up next?
+
+* add commits and push to the cron job.
+  * we also should clean up the repo (delete md/xml for old pages/category-names)
+* set up CNAME file mathblogging.org (the repo) to 
+* set up dreamhost to route beta.mathblogging.org to gh-pages.
+
+### Older notes
+
 Design
 
 * json:
